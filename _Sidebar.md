@@ -15,3 +15,4 @@
 
 <h2>History</h2>
 <a href='https://github.com/heejung-gjt/market/wiki/v1.0'>v1.0<a>
+<a href='https://github.com/heejung-gjt/market/wiki/v2.0'>v1.0<a>
