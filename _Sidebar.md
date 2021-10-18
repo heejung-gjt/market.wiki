@@ -8,7 +8,7 @@
 </summary>
 <ul>
 <li> <a href='https://github.com/heejung-gjt/market/wiki/%EC%A0%9C%ED%92%88-%EC%9D%B4%EB%AF%B8%EC%A7%80-media%ED%8C%8C%EC%9D%BC%EC%97%90%EC%84%9C-s3%EB%A1%9C-%EC%9D%B4%EB%8F%99'>media -> s3로 변경</a></li>
-<li> <a href='https://github.com/heejung-gjt/market/wiki/%EC%BF%BC%EB%A6%AC%EC%85%8B-%EC%88%98%EC%A0%95%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0'>media -> s3로 변경</a></li>
+<li> <a href='https://github.com/heejung-gjt/market/wiki/%EC%BF%BC%EB%A6%AC%EC%85%8B-%EC%88%98%EC%A0%95%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0'>media ->쿼리셋 수정을 통한 웹 서비스 성능 개선</a></li>
 </ul>
 </ul>
 </details>
