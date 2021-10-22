@@ -26,4 +26,5 @@
 <br>
 
 <h2>History</h2>
-<a href='https://github.com/Neo-News/Neo-News/wiki/v1.0'>v1.0<a>  <br>
+<a href='https://github.com/heejung-gjt/market/wiki/v1.0'>v1.0<a>  <br>
+<a href='https://github.com/heejung-gjt/market/wiki/v2.0'>v2.0<a> 
