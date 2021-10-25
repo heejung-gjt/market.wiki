@@ -18,7 +18,7 @@
 :bookmark_tabs:  Tech
 </summary>
 <ul>
-<li> <a href=''></a></li>
+<li> <a href='https://github.com/heejung-gjt/market/wiki/scp%EB%A1%9C-%EC%84%9C%EB%B2%84%EC%97%90-.env%EC%A0%84%EC%86%A1%ED%95%98%EA%B8%B0'>scp</a></li>
 
 </ul>
 </ul>
