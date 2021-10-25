@@ -1,4 +1,4 @@
-<h2> v2.0 </h2>
+<h2> v2.1 </h2>
 <a href='https://github.com/heejung-gjt/market/wiki/%EB%B0%B0%EC%9A%B4%EC%A0%90-&-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD'>배운점 & 진행사항</a>    
 <br>
 <br>
