@@ -28,3 +28,4 @@
 <h2>History</h2>
 <a href='https://github.com/heejung-gjt/market/wiki/v1.0'>v1.0<a>  <br>
 <a href='https://github.com/heejung-gjt/market/wiki/v2.0'>v2.0<a> <br>
+<a href='https://github.com/heejung-gjt/market/wiki/v2.1'>v2.1<a> <br>
