@@ -13,6 +13,17 @@
 </ul>
 </details>
 
+<details>
+<summary>
+:bookmark_tabs:  Tech
+</summary>
+<ul>
+<li> <a href=''></a></li>
+
+</ul>
+</ul>
+</details>
+
 
 <details>
 <summary>
